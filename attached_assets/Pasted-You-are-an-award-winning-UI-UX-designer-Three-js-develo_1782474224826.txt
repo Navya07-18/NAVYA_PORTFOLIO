@@ -1,0 +1,541 @@
+You are an award-winning UI/UX designer, Three.js developer, React expert, and creative portfolio designer.
+
+Create an unforgettable, premium-quality personal portfolio website for an AI Engineer named
+
+NAVYA MYADARAPU
+
+This should NOT look like a template.
+
+It should feel like a mix of
+
+• Apple
+• Tesla
+• Stripe
+• Linear
+• Vercel
+• Framer
+• Awwwards winning websites
+
+The website should immediately impress recruiters from Google, Microsoft, OpenAI, NVIDIA, Meta, Amazon and AI startups.
+
+-----------------------------------
+TECH STACK
+-----------------------------------
+
+Use
+
+React
+Vite
+TailwindCSS
+Three.js
+React Three Fiber
+Drei
+Framer Motion
+GSAP (where needed)
+Spline support if required
+
+Everything should be responsive.
+
+Use smooth scrolling.
+
+Use premium animations.
+
+No lag.
+
+No unnecessary loading screens.
+
+Optimize performance.
+
+-----------------------------------
+THEME
+-----------------------------------
+
+Dark futuristic theme
+
+Background:
+Deep black (#050505)
+
+Accent colors
+
+Electric Blue
+Purple
+Cyan
+
+Glassmorphism cards
+
+Floating glowing particles
+
+Gradient lighting
+
+Animated grids
+
+Tiny stars
+
+Soft blur effects
+
+Mouse-following glow
+
+Modern typography
+
+Luxury spacing
+
+-----------------------------------
+LANDING PAGE
+-----------------------------------
+
+The first section should feel cinematic.
+
+A full screen hero section.
+
+Center a beautiful animated 3D AI hologram.
+
+Ideas:
+
+AI brain
+
+Neural network
+
+Floating holographic orb
+
+Digital planet
+
+Interactive polygon mesh
+
+When the mouse moves,
+the object reacts.
+
+Scrolling slowly rotates the object.
+
+Large heading:
+
+Hi,
+I'm
+NAVYA MYADARAPU
+
+Below:
+
+AI Engineer
+Machine Learning Enthusiast
+Frontend Developer
+Hackathon Builder
+Creative Problem Solver
+
+Use animated typewriter effect.
+
+CTA buttons
+
+Explore My Journey
+
+Download Resume
+
+Contact Me
+
+Social Icons
+
+GitHub
+
+LinkedIn
+
+Email
+
+-----------------------------------
+BACKGROUND EXPERIENCE
+-----------------------------------
+
+As users scroll,
+
+show subtle AI-inspired storytelling.
+
+Example:
+
+Lines connect like neural networks.
+
+Particles move.
+
+Floating equations.
+
+Matrix-style code rain very lightly.
+
+Do NOT overdo effects.
+
+Everything must remain elegant.
+
+-----------------------------------
+ABOUT ME
+-----------------------------------
+
+Create a storytelling section.
+
+Instead of plain text,
+make it interactive.
+
+Timeline animation.
+
+Include:
+
+Third-year B.Tech AI student
+
+Aurora University
+
+Expected Graduation 2027
+
+Passionate about
+
+Artificial Intelligence
+
+Machine Learning
+
+Deep Learning
+
+NLP
+
+Frontend Development
+
+Research
+
+Problem Solving
+
+Hackathons
+
+Mention my curiosity for building AI that creates real-world impact.
+
+Include my dance passion as creativity outside technology.
+
+-----------------------------------
+SKILLS SECTION
+-----------------------------------
+
+Make this section futuristic.
+
+Create floating 3D skill spheres.
+
+Each sphere glows.
+
+Hover expands.
+
+Include
+
+Python
+
+C
+
+SQL
+
+JavaScript
+
+HTML
+
+CSS
+
+React
+
+TensorFlow
+
+Scikit-learn
+
+Pandas
+
+NumPy
+
+Machine Learning
+
+Deep Learning
+
+Natural Language Processing
+
+DSA
+
+Linear Algebra
+
+Probability
+
+Git
+
+PostgreSQL
+
+Each skill should animate.
+
+-----------------------------------
+EXPERIENCE
+-----------------------------------
+
+Animated vertical timeline.
+
+Include
+
+Ananth Technologies
+
+Industrial Engineer Intern
+
+GenAILakes
+
+AI Intern
+
+CognoRise InfoTech
+
+AI Intern
+
+XverseMeta
+
+Social Media Manager
+
+Each card expands with hover.
+
+Timeline glows while scrolling.
+
+-----------------------------------
+PROJECTS
+-----------------------------------
+
+Create premium project cards.
+
+Each project opens into a detailed modal.
+
+Projects:
+
+Sentiment Analysis using NLP
+
+Sign Language Recognition
+
+Credit Card Fraud Detection
+
+Hospital Management System
+
+AES File Encryption Tool
+
+Additionally include a Featured Projects section showcasing:
+
+Interview Royale
+(AI-powered real-time hiring battle arena built during Build Beyond Limits V2 Hackathon.)
+
+Highlight:
+- Real-time interview battles
+- AI evaluation
+- Valkey integration
+- React frontend
+- Modern dashboard
+
+Navytics AI
+(AI-powered meeting intelligence dashboard.)
+
+Highlight:
+- Meeting analytics
+- AI insights
+- Cost simulator
+- React
+- Charts
+- Productivity
+
+Each project card should have
+
+3D hover
+
+Glow
+
+GitHub button
+
+Live Demo button
+
+Tech stack badges
+
+Animated screenshots
+
+-----------------------------------
+CERTIFICATIONS
+-----------------------------------
+
+Premium cards.
+
+Neo4j
+
+Kafka
+
+Microsoft LLM
+
+Cyber Security Bootcamp
+
+Tableau Basics
+
+-----------------------------------
+RESEARCH
+-----------------------------------
+
+Beautiful spotlight section.
+
+Matrix Multiplication in Image Processing
+
+Presented at ICASEM 2024
+
+Include subtle mathematical animations.
+
+-----------------------------------
+HACKATHONS
+-----------------------------------
+
+Dedicated section.
+
+Beautiful trophy design.
+
+Timeline.
+
+Include
+
+React Hyderabad
+
+Build Beyond Limits V2
+
+Valkey Hackathon
+
+Describe my experience of solving real-world AI problems and collaborating under time constraints.
+
+-----------------------------------
+ACHIEVEMENTS
+-----------------------------------
+
+Animated counters.
+
+Internships Completed
+
+Projects Built
+
+Hackathons
+
+Research Presentation
+
+Certificates
+
+-----------------------------------
+FUN SECTION
+-----------------------------------
+
+A section titled
+
+Beyond Coding
+
+Include
+
+Dance
+
+Creative Design
+
+Learning German
+
+Exploring AI
+
+Hackathons
+
+Technology
+
+Make it visually playful.
+
+-----------------------------------
+CONTACT SECTION
+-----------------------------------
+
+Beautiful futuristic contact form.
+
+Glassmorphism.
+
+Animated send button.
+
+Interactive globe in background.
+
+Show
+
+Email
+
+LinkedIn
+
+GitHub
+
+-----------------------------------
+FOOTER
+-----------------------------------
+
+Minimal.
+
+Elegant.
+
+Include
+
+Designed and Developed by
+
+Navya Myadarapu
+
+Made with ❤️ and React
+
+-----------------------------------
+SPECIAL EFFECTS
+-----------------------------------
+
+Parallax scrolling
+
+Floating gradients
+
+Cursor glow
+
+Smooth page transitions
+
+Section reveal animations
+
+Magnetic buttons
+
+3D tilt cards
+
+Interactive background
+
+Animated blobs
+
+Particle effects
+
+Scroll progress bar
+
+-----------------------------------
+PERFORMANCE
+-----------------------------------
+
+Maintain Lighthouse score above 95.
+
+Use lazy loading.
+
+Optimize Three.js rendering.
+
+Avoid frame drops.
+
+-----------------------------------
+BONUS FEATURES
+-----------------------------------
+
+Command Palette (Ctrl + K)
+
+Dark mode lighting controls
+
+AI assistant floating icon
+
+Resume download
+
+Custom cursor
+
+Background music toggle
+
+Animated loading percentage
+
+Project search
+
+Interactive timeline
+
+Particle mode switch
+
+Keyboard shortcuts
+
+-----------------------------------
+FINAL GOAL
+-----------------------------------
+
+The website should make recruiters think
+
+"Wow... this portfolio is unlike anything I've seen."
+
+It should feel premium, futuristic, cinematic, interactive, and memorable while remaining clean, elegant, and professional.
+
+Generate the complete React project with proper folder structure, reusable components, clean code, comments, responsive design, and production-ready quality.

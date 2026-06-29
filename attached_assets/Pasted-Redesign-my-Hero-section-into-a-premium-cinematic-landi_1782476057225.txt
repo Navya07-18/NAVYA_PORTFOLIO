@@ -1,0 +1,60 @@
+Redesign my Hero section into a premium, cinematic landing page.
+
+I want my own photo to be the centerpiece of the Hero section.
+
+Layout:
+• Place my image exactly in the center of the screen.
+• The image should be large enough to become the visual focus.
+• Keep enough whitespace around it for a premium, minimal look.
+
+Image Styling:
+• Use my uploaded image as the hero portrait.
+• Remove the background from the image if necessary and use only the subject.
+• Make the image slightly transparent (around 85–90% opacity) so it blends naturally into the page.
+• Add soft blue and purple lighting around the edges.
+• Add a subtle glass/glow effect behind the image.
+• Apply a floating animation so the image gently moves up and down.
+• Add a slight 3D tilt that reacts to mouse movement.
+• Add a soft shadow beneath the image.
+• Keep the image crisp and high quality.
+
+Background Typography:
+• Behind my image, place my full name in HUGE uppercase letters.
+
+Example:
+
+NAVYA
+MYADARAPU
+
+The text should:
+• Cover most of the screen width.
+• Stay behind the image.
+• Be partially hidden by the portrait.
+• Use a bold modern font.
+• Have very low opacity (5–10%).
+• Use a gradient from dark gray to blue.
+• Add a subtle blur and glow.
+• Move slightly slower than the page while scrolling (parallax effect).
+
+Entrance Animation:
+• The background name fades in first.
+• Then my portrait smoothly fades in.
+• The portrait should rise slightly while appearing.
+• Finally, the hero text and buttons appear one by one.
+
+Scroll Animation:
+• As the user scrolls down:
+  - My image should slowly move upward.
+  - Fade away gradually.
+  - Scale down slightly.
+  - Completely disappear before the About section starts.
+
+• The background name should remain visible longer and slowly fade away afterward.
+
+• When scrolling back to the top, both the portrait and the background typography should smoothly return with reverse animations.
+
+The animation must feel luxurious and cinematic like Apple, Tesla, or an Awwwards-winning website.
+
+Use Framer Motion or GSAP for all animations.
+
+Ensure the design is responsive on desktop, tablet, and mobile.
